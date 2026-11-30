@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "ALU estructural de 4 bits (UnAr + UnLog + Mux2a1)"      # Project title
-  author:       ""      # Your name
+  author:       "Leonardo Rafael Godinez Anguiano"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "ALU 4 bits: unidad aritmetica, unidad logica y mux 2 a 1"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
